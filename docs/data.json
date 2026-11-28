@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-11-27T14:59:27+00:00",
+ "wygenerowano": "2026-11-28T14:08:37+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
  "odrzucone_filtrem": 20,
@@ -24,43 +24,6 @@
   }
  ],
  "oferty": [
-  {
-   "id": "3545a47cfbd4d006",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Hajduki+Wielkie/licytacje_komornicze/18058353",
-   "pierwsze_wykrycie": "2026-11-25",
-   "adres": "RATUSZOWA",
-   "miasto": "Chorzów",
-   "dzielnica": "Hajduki Wielkie",
-   "cena_wywolawcza": 58425,
-   "metraz": 42.0,
-   "pokoje": 1,
-   "pietro": null,
-   "data_licytacji": "2026-11-27",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "1391 zł/m²",
-   "niekompletna": false,
-   "opis": "pierwsza licytacja nieruchomości: LOKAL MIESZKALNY STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Prawo odrębnej własności lokalu. Dla ww. nieruchomości lokalowej Sąd Rejonowy w Chorzowie Wydział Ksiąg Wieczystych prowadzi księgę wieczystą nr ***. Lokal usytuowany jest na parterze budynku (1 kondygnacja). Posiada powierzchnię użytkową 33,20 m2 i składa się z 1 pokoju, kuchni i WC (obecnie łazienka). Po przebudowie i podziale kuchni w mieszkaniu wydzielono korytarz i łazienkę. Do lokalu przynależy piwnica o...",
-   "cena_za_m2": 1391
-  },
   {
    "id": "a9ae3b13a9d2d104",
    "zrodlo": "przetargi.adradar.pl",
@@ -767,43 +730,6 @@
    "cena_za_m2": 2454
   },
   {
-   "id": "0682dc65da7d4002",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/%C5%9Ar%C3%B3dmie%C5%9Bcie/licytacje_komornicze/18002533",
-   "pierwsze_wykrycie": "2026-11-25",
-   "adres": null,
-   "miasto": "Bytom",
-   "dzielnica": "Śródmieście",
-   "cena_wywolawcza": 122100,
-   "metraz": 49.0,
-   "pokoje": 2,
-   "pietro": null,
-   "data_licytacji": "2026-11-27",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2492 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "pierwsza licytacja nieruchomości: ***LOKAL MIESZKALNY*** Lokal mieszkalny nr ***\\***\\*** położony w Bytomiu przy ul. Gwareckiej ***\\***\\*** składający się z: -2 pokoi; -1 przedpokoju; -1 kuchni; -1 łazienki; -1 piwnicy (pomieszczenie przynależne); o powierzchni użytkowej wraz z powierzchnią pomieszczeń przynależnych wynoszącą 49,0400 m2. ***Adres nieruchomości*** Gwarecka ***\\***\\***/\\***\\***, 41-902 Bytom, poczta Bytom ***Przeznaczenie gospodarcze nieruchomości*** Nieruchomości lokalowe mie...",
-   "cena_za_m2": 2492
-  },
-  {
    "id": "8169d135b4abebdf",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
@@ -913,6 +839,43 @@
    "niekompletna": false,
    "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: LOKAL STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ W PIEKARACH ŚLĄSKICH Lokal mieszkalny stanowiący odrębną nieruchomość położony pod adresem ul. Szmaragdowa ***/***/***, miejscowość Piekary Śląskie, gmina Piekary Śląskie, powiat Piekary Śląskie, województwo śląskie wraz z udziałem w nieruchomości wspólnej, którą stanowi grunt oraz część budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali wynoszący 280/100000 części. Dla p...",
    "cena_za_m2": 2649
+  },
+  {
+   "id": "c7c5a67127418bd2",
+   "zrodlo": "przetargi.adradar.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Czelad%C5%BA/licytacje_komornicze/18088813",
+   "pierwsze_wykrycie": "2026-11-28",
+   "adres": null,
+   "miasto": "Czeladź",
+   "dzielnica": null,
+   "cena_wywolawcza": 42667,
+   "metraz": 16.0,
+   "pokoje": 1,
+   "pietro": null,
+   "data_licytacji": "2026-12-04",
+   "wadium": null,
+   "typ_postepowania": "licytacja komornicza",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2667 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "druga licytacja w trybie elektronicznym nieruchomości: LOKAL MIESZKALNY O ŁĄCZNEJ POWIERZCHNI 15,48M2 lokal mieszkalny o pow. użytkowej 9,16m2 + piwnica 1,82m2 i komórka 4,5m2 ***Adres nieruchomości*** ul. 3 Kwietnia ***/***, 41-250 Czeladź, poczta Czeladź ***Przeznaczenie gospodarcze nieruchomości*** Teren zabudowy mieszkaniowej wielorodzinnej ***Dla nieruchomości prowadzona jest dokumentacja*** księga wieczysta (NKW) o numerze ***, Sąd Rejonowy w Czeladzi IV Wydział Ksiąg Wieczystych ***Ce...",
+   "cena_za_m2": 2667
   },
   {
    "id": "9139a6f30707e695",
@@ -1216,9 +1179,9 @@
    "zrodla_dodatkowe": [],
    "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Nowy+Bytom/licytacje_komornicze/18048816",
    "pierwsze_wykrycie": "2026-11-25",
-   "adres": null,
-   "miasto": "Bytom",
-   "dzielnica": null,
+   "adres": "SZYMAŁY",
+   "miasto": "Ruda Śląska",
+   "dzielnica": "Nowy Bytom",
    "cena_wywolawcza": 150000,
    "metraz": 42.0,
    "pokoje": 2,
@@ -1239,11 +1202,11 @@
    },
    "flaga_okolica": {
     "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
    },
    "perelka": false,
-   "notatka": "3571 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
+   "notatka": "3571 zł/m²",
+   "niekompletna": false,
    "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: LOKAL MIESZKALNY NR *** STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ WRAZ Z UDZIAŁEM W CZĘŚCI WSPÓLNEJ LOKAL MIESZKALNY ***Adres nieruchomości*** SZYMAŁY ***, 41-709 RUDA ŚLĄSKA, poczta Ruda Śląska ***Przeznaczenie gospodarcze nieruchomości*** Tereny mieszkaniowe ***Dla nieruchomości prowadzona jest dokumentacja*** księga wieczysta (NKW) o numerze ***, Sąd Rejonowy w Rudzie Śląskiej V Wydział Ksiąg Wieczystych ***",
    "cena_za_m2": 3571
   },
@@ -1320,6 +1283,43 @@
    "niekompletna": true,
    "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
    "cena_za_m2": 3881
+  },
+  {
+   "id": "99370eddaaac0a0f",
+   "zrodlo": "przetargi.adradar.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Helenka/licytacje_komornicze/17998193",
+   "pierwsze_wykrycie": "2026-11-28",
+   "adres": "Baczyńskiego",
+   "miasto": "Zabrze",
+   "dzielnica": "Helenka",
+   "cena_wywolawcza": 147800,
+   "metraz": 38.0,
+   "pokoje": 2,
+   "pietro": null,
+   "data_licytacji": "2026-12-09",
+   "wadium": null,
+   "typ_postepowania": "licytacja komornicza",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
+   },
+   "perelka": false,
+   "notatka": "3889 zł/m²",
+   "niekompletna": false,
+   "opis": "druga licytacja w trybie elektronicznym nieruchomości: LOKAL STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Lokal mieszkalny nr ***, położony w budynku nr ***, przy ul. Baczyńskiego w Zabrzu, składający się z 2 pokoi, kuchni, łazienki z wc oraz przedpokoju. Powierzchnia lokalu mieszkalnego wynosi 38,30 m2. Wykaz pomieszczeń lokalu: Pokój 16,40 m2, Pokój 9,60 m2, Kuchnia 4,50 m2, Łazienka z wc 3,60 m2, Przedpokój 4,20 m2, Razem pow. użytkowa 38,30 m2. Lokal położony jest na parterze budynku, posiada balkon....",
+   "cena_za_m2": 3889
   },
   {
    "id": "f21d2e6236c7acc3",
