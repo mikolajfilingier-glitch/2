@@ -1,8 +1,8 @@
 {
- "wygenerowano": "2026-11-28T14:08:37+00:00",
+ "wygenerowano": "2026-11-29T14:10:51+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
- "odrzucone_filtrem": 20,
+ "odrzucone_filtrem": 19,
  "zrodla": [
   {
    "nazwa": "przetargi.adradar.pl",
@@ -1061,6 +1061,43 @@
    "niekompletna": true,
    "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
    "cena_za_m2": 2834
+  },
+  {
+   "id": "6eda77986099259c",
+   "zrodlo": "przetargi.adradar.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Centrum/licytacje_komornicze/18048867",
+   "pierwsze_wykrycie": "2026-11-29",
+   "adres": "Wolności",
+   "miasto": "Zabrze",
+   "dzielnica": "Centrum",
+   "cena_wywolawcza": 104325,
+   "metraz": 35.0,
+   "pokoje": 2,
+   "pietro": null,
+   "data_licytacji": "2026-12-03",
+   "wadium": null,
+   "typ_postepowania": "licytacja komornicza",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
+   },
+   "perelka": false,
+   "notatka": "2981 zł/m²",
+   "niekompletna": false,
+   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: LOKAL MIESZKALNY Dla nieruchomości urządzona jest księga wieczysta KW nr *** prowadzona przez Sąd Rejonowy w Zabrzu Wydział VI Ksiąg Wieczystych. Powierzchnia ogólna lokalu mieszkalnego: 34,45 m2. Powierzchnia ogólna pomieszczenia przynależnego – piwnicy: 13,85 m2. Udział w wysokości 132/1000 w nieruchomości wspólnej oznaczonej jako ***. Budynek przy ulicy Wolności *** posiada trzy kontygnacje, jest podpiwniczony, wykonany w technolog...",
+   "cena_za_m2": 2981
   },
   {
    "id": "b745a17efe0c3fc5",
