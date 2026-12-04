@@ -1,19 +1,19 @@
 {
- "wygenerowano": "2026-12-03T04:53:40+00:00",
+ "wygenerowano": "2026-12-04T05:53:59+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
- "odrzucone_filtrem": 19,
+ "odrzucone_filtrem": 4,
  "zrodla": [
   {
    "nazwa": "przetargi.adradar.pl",
    "ok": true,
-   "liczba": 14,
+   "liczba": 10,
    "uwaga": "Lista niefiltrowana (filtr 'mieszkania' przekierowuje na archiwum) — typ nieruchomości odsiewany po stronie skryptu. Bez płatnego dostępu portal pokazuje tylko część aktualnych ogłoszeń."
   },
   {
    "nazwa": "listaprzetargow.pl",
    "ok": true,
-   "liczba": 50,
+   "liczba": 25,
    "uwaga": "Dokładna ulica i kontakt są ukryte za płatnym dostępem portalu — widoczne jest tylko miasto, czasem dzielnica."
   },
   {
@@ -97,43 +97,6 @@
    "niekompletna": false,
    "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ## LOKAL MIESZKALNY STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Lokal mieszkalny stanowiący odrębną nieruchomość położony w Bytomiu przy ul. Powstańców Warszawskich ***/***. Budynek (i oficyna) 4 piętrowy, wybudowany około 1900 roku. Stan techniczny budynku średni. Otoczenie budynku w różnym stanie wizualnym. Budynek wpisany do Gminnej Ewidencji Zabytków (historyzm / neogotyk) i objęty ochroną w m.p.z.p. Mieszkanie usytuowane jest na 4 piętrze (p...",
    "cena_za_m2": 1255
-  },
-  {
-   "id": "a9ae3b13a9d2d104",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/%C5%9Ar%C3%B3dmie%C5%9Bcie/licytacje_komornicze/18018646",
-   "pierwsze_wykrycie": "2026-11-26",
-   "adres": "Karola Miarki",
-   "miasto": "Bytom",
-   "dzielnica": "Śródmieście",
-   "cena_wywolawcza": 172533,
-   "metraz": 122.0,
-   "pokoje": 4,
-   "pietro": null,
-   "data_licytacji": "2026-12-03",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "1414 zł/m²; duży metraż",
-   "niekompletna": false,
-   "opis": "druga licytacja w trybie elektronicznym nieruchomości: ***NIERUCHOMOŚĆ ZAPISANA W KW *** OPISANA JAKO LOKAL STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ. POŁOŻENIE BYTOM, MIARKI, ***/*** I ***A.*** Nieruchomość lokalowa stanowiąca samodzielny lokal mieszkalny nr *** i ***a o powierzchni użytkowej 121,60 m2, usytuowana na czwartym piętrze budynku wielomieszkaniowego, wielorodzinnego, położonego w Bytomiu przy ulicy Karola Miarki ***. Budynek zlokalizowany jest na działce nr *** z obrębu 0002 Bytom. Udział...",
-   "cena_za_m2": 1414
   },
   {
    "id": "d677e53ccbf649ec",
@@ -358,43 +321,6 @@
    "cena_za_m2": 2073
   },
   {
-   "id": "7e2231fc69b0b505",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/555638-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 91700,
-   "metraz": 43.68,
-   "pokoje": 2,
-   "pietro": "parter",
-   "data_licytacji": "2026-12-11",
-   "wadium": 9170,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2099 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 2099
-  },
-  {
    "id": "c5d32b86f4e72d98",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
@@ -504,43 +430,6 @@
    "niekompletna": true,
    "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
    "cena_za_m2": 2199
-  },
-  {
-   "id": "cc9b135f315337a9",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/555637-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 76650,
-   "metraz": 34.8,
-   "pokoje": 1,
-   "pietro": "parter",
-   "data_licytacji": "2026-12-11",
-   "wadium": 7665,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2203 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 2203
   },
   {
    "id": "414ba2c83958e391",
@@ -915,43 +804,6 @@
    "cena_za_m2": 2667
   },
   {
-   "id": "9139a6f30707e695",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/555639-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 109550,
-   "metraz": 40.88,
-   "pokoje": 1,
-   "pietro": "2",
-   "data_licytacji": "2026-12-11",
-   "wadium": 10955,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2680 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 2680
-  },
-  {
    "id": "eadc00c2471b714a",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
@@ -1026,43 +878,6 @@
    "cena_za_m2": 2717
   },
   {
-   "id": "da8d036554cbbf13",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/554294-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 102957,
-   "metraz": 37.56,
-   "pokoje": 2,
-   "pietro": "1",
-   "data_licytacji": "2026-12-09",
-   "wadium": 10296,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2741 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 2741
-  },
-  {
    "id": "f5bb35e662228462",
    "zrodlo": "przetargi.adradar.pl",
    "zrodla_dodatkowe": [],
@@ -1098,43 +913,6 @@
    "niekompletna": false,
    "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ***ZABRZE MIKULCZYCE - M3, POW. UŻYT. 41,85 M2, PARTER*** Lokal mieszkalny, położony na parterze budynku wielorodzinnego, składający się z 2 pokoi, kuchni, przedpokoju i łazienki z WC, o powierzchni użytkowej 41,85 m2. Do lokalu przynależy pomieszczenie piwnicy o pow. 5,88 m2. ***Adres nieruchomości*** ul. Żwirki i Wigury ***/***, 41-807 Zabrze, poczta Zabrze ***Przeznaczenie gospodarcze nieruchomości*** Teren zabudowy mieszkaniowej w...",
    "cena_za_m2": 2842
-  },
-  {
-   "id": "6eda77986099259c",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Centrum/licytacje_komornicze/18048867",
-   "pierwsze_wykrycie": "2026-11-29",
-   "adres": "Wolności",
-   "miasto": "Zabrze",
-   "dzielnica": "Centrum",
-   "cena_wywolawcza": 104325,
-   "metraz": 35.0,
-   "pokoje": 2,
-   "pietro": null,
-   "data_licytacji": "2026-12-03",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "2981 zł/m²",
-   "niekompletna": false,
-   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: LOKAL MIESZKALNY Dla nieruchomości urządzona jest księga wieczysta KW nr *** prowadzona przez Sąd Rejonowy w Zabrzu Wydział VI Ksiąg Wieczystych. Powierzchnia ogólna lokalu mieszkalnego: 34,45 m2. Powierzchnia ogólna pomieszczenia przynależnego – piwnicy: 13,85 m2. Udział w wysokości 132/1000 w nieruchomości wspólnej oznaczonej jako ***. Budynek przy ulicy Wolności *** posiada trzy kontygnacje, jest podpiwniczony, wykonany w technolog...",
-   "cena_za_m2": 2981
   },
   {
    "id": "b745a17efe0c3fc5",
@@ -1211,80 +989,6 @@
    "cena_za_m2": 3276
   },
   {
-   "id": "53c51679f0e01f0d",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/555636-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 119700,
-   "metraz": 35.99,
-   "pokoje": 1,
-   "pietro": "2",
-   "data_licytacji": "2026-12-11",
-   "wadium": 11970,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "3326 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 3326
-  },
-  {
-   "id": "356f6147ec66638b",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/554283-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 130792,
-   "metraz": 33.7,
-   "pokoje": 1,
-   "pietro": "2",
-   "data_licytacji": "2026-12-09",
-   "wadium": 13079,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "3881 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 3881
-  },
-  {
    "id": "99370eddaaac0a0f",
    "zrodlo": "przetargi.adradar.pl",
    "zrodla_dodatkowe": [],
@@ -1320,191 +1024,6 @@
    "niekompletna": false,
    "opis": "druga licytacja w trybie elektronicznym nieruchomości: LOKAL STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Lokal mieszkalny nr ***, położony w budynku nr ***, przy ul. Baczyńskiego w Zabrzu, składający się z 2 pokoi, kuchni, łazienki z wc oraz przedpokoju. Powierzchnia lokalu mieszkalnego wynosi 38,30 m2. Wykaz pomieszczeń lokalu: Pokój 16,40 m2, Pokój 9,60 m2, Kuchnia 4,50 m2, Łazienka z wc 3,60 m2, Przedpokój 4,20 m2, Razem pow. użytkowa 38,30 m2. Lokal położony jest na parterze budynku, posiada balkon....",
    "cena_za_m2": 3889
-  },
-  {
-   "id": "f21d2e6236c7acc3",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/554293-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 163400,
-   "metraz": 41.5,
-   "pokoje": 1,
-   "pietro": "parter",
-   "data_licytacji": "2026-12-09",
-   "wadium": 16340,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "3937 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 3937
-  },
-  {
-   "id": "3ecc55812f307da2",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Sosnowiec/licytacje_komornicze/18109615",
-   "pierwsze_wykrycie": "2026-11-27",
-   "adres": null,
-   "miasto": "Sosnowiec",
-   "dzielnica": null,
-   "cena_wywolawcza": 177750,
-   "metraz": 44.0,
-   "pokoje": 3,
-   "pietro": null,
-   "data_licytacji": "2026-12-03",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "4040 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: *** *** ***Adres nieruchomości*** ul. marsz. Józefa Piłsudskiego ***/***, 41-200 Sosnowiec, poczta Sosnowiec ***Przeznaczenie gospodarcze nieruchomości*** Tereny mieszkaniowe ***Dla nieruchomości prowadzona jest dokumentacja*** księga wieczysta (NKW) o numerze ***, Sąd Rejonowy w Sosnowcu VI Wydział Ksiąg Wieczystych ***",
-   "cena_za_m2": 4040
-  },
-  {
-   "id": "a59416c4c9874499",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Ruda+%C5%9Al%C4%85ska/licytacje_komornicze/18078553",
-   "pierwsze_wykrycie": "2026-11-27",
-   "adres": "BZÓW",
-   "miasto": "Ruda Śląska",
-   "dzielnica": null,
-   "cena_wywolawcza": 168000,
-   "metraz": 40.0,
-   "pokoje": 2,
-   "pietro": null,
-   "data_licytacji": "2026-12-03",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "4200 zł/m²",
-   "niekompletna": false,
-   "opis": "pierwsza licytacja nieruchomości: LOKAL MIESZKALNY NR 2 STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ WRAZ Z UDZIAŁEM W CZĘŚCI WSPÓLNEJ ***LOKAL MIESZKALNY*** ***Adres nieruchomości*** BZÓW ***, 41-700 RUDA ŚLĄSKA, poczta M. Ruda Śląska ***Przeznaczenie gospodarcze nieruchomości*** Tereny mieszkaniowe ***Dla nieruchomości prowadzona jest dokumentacja*** księga wieczysta (NKW) o numerze ***, Sąd Rejonowy w Rudzie Śląskiej V Wydział Ksiąg Wieczystych ***Dłużnik*** *** ***",
-   "cena_za_m2": 4200
-  },
-  {
-   "id": "88a8bf13d76165cf",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/554291-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 155043,
-   "metraz": 36.9,
-   "pokoje": 1,
-   "pietro": "1",
-   "data_licytacji": "2026-12-09",
-   "wadium": 15504,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "4202 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 4202
-  },
-  {
-   "id": "3067034b262d9db6",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/554290-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 171603,
-   "metraz": 40.74,
-   "pokoje": 2,
-   "pietro": "2",
-   "data_licytacji": "2026-12-09",
-   "wadium": 17160,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "4212 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 4212
   },
   {
    "id": "e334af291fba6e7e",
@@ -1616,43 +1135,6 @@
    "niekompletna": false,
    "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ***SPÓŁDZIELCZE WŁASNOŚCIOWE PRAWO DO LOKALU MIESZKALNEGO*** Przedmiotem licytacji jest zamieszkały przez dłużnika lokal mieszkalny nr ***, położony w województwie śląskim, powiecie m. Katowice, gminie m. Katowice, miejscowości Katowice, obrębie 0003, Dz. Ligota, przy ul. Ligockiej ***, na IX kondygnacji nadziemnej (8 piętrze) budynku mieszkalnego, wielorodzinnego, objęty ograniczonym prawem rzeczowym, tj. spółdzielczym prawem własnoś...",
    "cena_za_m2": 5371
-  },
-  {
-   "id": "128216baef188b48",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/554292-przetarg-mieszkanie-katowice-slaskie",
-   "pierwsze_wykrycie": "2026-11-24",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 104444,
-   "metraz": 17.76,
-   "pokoje": 1,
-   "pietro": "2",
-   "data_licytacji": "2026-12-09",
-   "wadium": 10444,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "5881 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 5881
   }
  ]
 }
