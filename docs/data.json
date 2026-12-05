@@ -1,8 +1,8 @@
 {
- "wygenerowano": "2026-12-04T05:53:59+00:00",
+ "wygenerowano": "2026-12-05T14:15:50+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
- "odrzucone_filtrem": 4,
+ "odrzucone_filtrem": 3,
  "zrodla": [
   {
    "nazwa": "przetargi.adradar.pl",
@@ -105,7 +105,7 @@
    "link": "https://listaprzetargow.pl/oferty/552414-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 60000,
    "metraz": 35.56,
@@ -142,7 +142,7 @@
    "link": "https://listaprzetargow.pl/oferty/552419-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 80000,
    "metraz": 45.63,
@@ -173,13 +173,87 @@
    "cena_za_m2": 1753
   },
   {
+   "id": "5169c4bb85ba5990",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558266-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-05",
+   "adres": null,
+   "miasto": "Sosnowiec",
+   "dzielnica": null,
+   "cena_wywolawcza": 80000,
+   "metraz": 44.4,
+   "pokoje": 2,
+   "pietro": "3",
+   "data_licytacji": "2027-02-03",
+   "wadium": 8000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1802 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1802
+  },
+  {
+   "id": "b22e8963d3c8e539",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558259-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-05",
+   "adres": null,
+   "miasto": "Sosnowiec",
+   "dzielnica": null,
+   "cena_wywolawcza": 50000,
+   "metraz": 27.41,
+   "pokoje": 1,
+   "pietro": "parter",
+   "data_licytacji": "2027-02-03",
+   "wadium": 5000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1824 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1824
+  },
+  {
    "id": "304481640e9e52fc",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
    "link": "https://listaprzetargow.pl/oferty/552416-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 90000,
    "metraz": 48.1,
@@ -216,7 +290,7 @@
    "link": "https://listaprzetargow.pl/oferty/552413-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 93000,
    "metraz": 48.2,
@@ -253,7 +327,7 @@
    "link": "https://listaprzetargow.pl/oferty/552415-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 70000,
    "metraz": 35.4,
@@ -284,13 +358,126 @@
    "cena_za_m2": 1977
   },
   {
+   "id": "bb5f647d238a96d0",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558261-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-05",
+   "adres": null,
+   "miasto": "Sosnowiec",
+   "dzielnica": null,
+   "cena_wywolawcza": 60000,
+   "metraz": 29.88,
+   "pokoje": 1,
+   "pietro": "2",
+   "data_licytacji": "2027-02-03",
+   "wadium": 6000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2008 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2008
+  },
+  {
+   "id": "5e097f1300e10212",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [
+    "listaprzetargow.pl"
+   ],
+   "link": "https://listaprzetargow.pl/oferty/558264-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-05",
+   "adres": null,
+   "miasto": "Sosnowiec",
+   "dzielnica": null,
+   "cena_wywolawcza": 70000,
+   "metraz": 34.5,
+   "pokoje": 2,
+   "pietro": "3",
+   "data_licytacji": "2027-02-03",
+   "wadium": 7000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2029 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2029
+  },
+  {
+   "id": "14fe263f4e343c83",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558262-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-05",
+   "adres": null,
+   "miasto": "Sosnowiec",
+   "dzielnica": null,
+   "cena_wywolawcza": 90000,
+   "metraz": 43.7,
+   "pokoje": 2,
+   "pietro": "1",
+   "data_licytacji": "2027-02-03",
+   "wadium": 9000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2059 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2059
+  },
+  {
    "id": "869d971b437f0f8a",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
    "link": "https://listaprzetargow.pl/oferty/552417-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 80000,
    "metraz": 38.6,
@@ -321,13 +508,52 @@
    "cena_za_m2": 2073
   },
   {
+   "id": "63e6649406a085b3",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [
+    "listaprzetargow.pl"
+   ],
+   "link": "https://listaprzetargow.pl/oferty/558265-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-05",
+   "adres": null,
+   "miasto": "Sosnowiec",
+   "dzielnica": null,
+   "cena_wywolawcza": 70000,
+   "metraz": 33.58,
+   "pokoje": 1,
+   "pietro": "1",
+   "data_licytacji": "2027-02-03",
+   "wadium": 7000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2085 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2085
+  },
+  {
    "id": "c5d32b86f4e72d98",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
    "link": "https://listaprzetargow.pl/oferty/552418-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 70000,
    "metraz": 32.8,
@@ -364,7 +590,7 @@
    "link": "https://listaprzetargow.pl/oferty/552412-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 100000,
    "metraz": 46.21,
@@ -395,50 +621,13 @@
    "cena_za_m2": 2164
   },
   {
-   "id": "15d16998cebffe2b",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/552402-przetarg-mieszkanie-zabrze-slaskie",
-   "pierwsze_wykrycie": "2026-11-09",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 120000,
-   "metraz": 54.58,
-   "pokoje": 2,
-   "pietro": "1",
-   "data_licytacji": "2027-01-04",
-   "wadium": 12000,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2199 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 2199
-  },
-  {
    "id": "414ba2c83958e391",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
    "link": "https://listaprzetargow.pl/oferty/552405-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 70000,
    "metraz": 31.77,
@@ -469,87 +658,13 @@
    "cena_za_m2": 2203
   },
   {
-   "id": "e2e335afb6114c32",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/552401-przetarg-mieszkanie-zabrze-slaskie",
-   "pierwsze_wykrycie": "2026-11-09",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 110000,
-   "metraz": 49.1,
-   "pokoje": 3,
-   "pietro": "4",
-   "data_licytacji": "2027-01-04",
-   "wadium": 10000,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2240 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 2240
-  },
-  {
-   "id": "b46c4805f79f2e18",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/552400-przetarg-mieszkanie-zabrze-slaskie",
-   "pierwsze_wykrycie": "2026-11-09",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 90000,
-   "metraz": 39.25,
-   "pokoje": 2,
-   "pietro": "1",
-   "data_licytacji": "2027-01-04",
-   "wadium": 9000,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2293 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 2293
-  },
-  {
    "id": "0e42c079117676cb",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
    "link": "https://listaprzetargow.pl/oferty/552404-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 80000,
    "metraz": 34.55,
@@ -586,7 +701,7 @@
    "link": "https://listaprzetargow.pl/oferty/552408-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 120000,
    "metraz": 49.9,
@@ -625,7 +740,7 @@
    "link": "https://listaprzetargow.pl/oferty/552407-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 90000,
    "metraz": 36.67,
@@ -662,7 +777,7 @@
    "link": "https://listaprzetargow.pl/oferty/552409-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 110000,
    "metraz": 43.93,
@@ -699,7 +814,7 @@
    "link": "https://listaprzetargow.pl/oferty/552411-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 90000,
    "metraz": 35.71,
@@ -730,124 +845,13 @@
    "cena_za_m2": 2520
   },
   {
-   "id": "8d64e3a8d870d486",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Piekary+%C5%9Al%C4%85skie/licytacje_komornicze/18002565",
-   "pierwsze_wykrycie": "2026-11-27",
-   "adres": "Szmaragdowa",
-   "miasto": "Piekary Śląskie",
-   "dzielnica": null,
-   "cena_wywolawcza": 129825,
-   "metraz": 49.0,
-   "pokoje": 2,
-   "pietro": null,
-   "data_licytacji": "2026-12-04",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "2649 zł/m²",
-   "niekompletna": false,
-   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: LOKAL STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ W PIEKARACH ŚLĄSKICH Lokal mieszkalny stanowiący odrębną nieruchomość położony pod adresem ul. Szmaragdowa ***/***/***, miejscowość Piekary Śląskie, gmina Piekary Śląskie, powiat Piekary Śląskie, województwo śląskie wraz z udziałem w nieruchomości wspólnej, którą stanowi grunt oraz część budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali wynoszący 280/100000 części. Dla p...",
-   "cena_za_m2": 2649
-  },
-  {
-   "id": "c7c5a67127418bd2",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Czelad%C5%BA/licytacje_komornicze/18088813",
-   "pierwsze_wykrycie": "2026-11-28",
-   "adres": null,
-   "miasto": "Czeladź",
-   "dzielnica": null,
-   "cena_wywolawcza": 42667,
-   "metraz": 16.0,
-   "pokoje": 1,
-   "pietro": null,
-   "data_licytacji": "2026-12-04",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2667 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "druga licytacja w trybie elektronicznym nieruchomości: LOKAL MIESZKALNY O ŁĄCZNEJ POWIERZCHNI 15,48M2 lokal mieszkalny o pow. użytkowej 9,16m2 + piwnica 1,82m2 i komórka 4,5m2 ***Adres nieruchomości*** ul. 3 Kwietnia ***/***, 41-250 Czeladź, poczta Czeladź ***Przeznaczenie gospodarcze nieruchomości*** Teren zabudowy mieszkaniowej wielorodzinnej ***Dla nieruchomości prowadzona jest dokumentacja*** księga wieczysta (NKW) o numerze ***, Sąd Rejonowy w Czeladzi IV Wydział Ksiąg Wieczystych ***Ce...",
-   "cena_za_m2": 2667
-  },
-  {
-   "id": "eadc00c2471b714a",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/552399-przetarg-mieszkanie-zabrze-slaskie",
-   "pierwsze_wykrycie": "2026-11-09",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 110000,
-   "metraz": 40.5,
-   "pokoje": 1,
-   "pietro": "2",
-   "data_licytacji": "2027-01-04",
-   "wadium": 11000,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "2716 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 2716
-  },
-  {
    "id": "f62e94d6cbae9d0e",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
    "link": "https://listaprzetargow.pl/oferty/552403-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 100000,
    "metraz": 36.8,
@@ -921,7 +925,7 @@
    "link": "https://listaprzetargow.pl/oferty/552410-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-11-09",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Sosnowiec",
    "dzielnica": null,
    "cena_wywolawcza": 90000,
    "metraz": 30.1,
@@ -950,43 +954,6 @@
    "niekompletna": true,
    "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
    "cena_za_m2": 2990
-  },
-  {
-   "id": "945520af7fcbc234",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/550483-przetarg-mieszkanie-zabrze-slaskie",
-   "pierwsze_wykrycie": "2026-12-03",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 92000,
-   "metraz": 28.08,
-   "pokoje": 1,
-   "pietro": "1",
-   "data_licytacji": "2026-12-09",
-   "wadium": 91000,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "3276 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 3276
   },
   {
    "id": "99370eddaaac0a0f",
@@ -1026,6 +993,80 @@
    "cena_za_m2": 3889
   },
   {
+   "id": "eedba517d306e0a2",
+   "zrodlo": "przetargi.adradar.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Klimont%C3%B3w/licytacje_komornicze/18153940",
+   "pierwsze_wykrycie": "2026-12-05",
+   "adres": "Kraszewskiego",
+   "miasto": "Sosnowiec",
+   "dzielnica": "Klimontów",
+   "cena_wywolawcza": 140250,
+   "metraz": 31.0,
+   "pokoje": 2,
+   "pietro": null,
+   "data_licytacji": "2026-12-10",
+   "wadium": null,
+   "typ_postepowania": "licytacja komornicza",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
+   },
+   "perelka": false,
+   "notatka": "4524 zł/m²",
+   "niekompletna": false,
+   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ## LOKAL MIESZKALNY Oszacowany lokal położony jest na I piętrze budynku. Powierzchnia użytkowa wynosi 31,11 m2. Lokal posiada pomieszczenie przynależne, piwnica o powierzchni 12,76 m2. Lokal sklada się z: 2 pokoi, kuchni (obecnie użytkowana jako sypialnia), łazienki, wc, przedpokoju (obecnie zaadaptowana częściowo na aneks kuchenny), balkonu. Poniższe dane zawarto w operacie szacunkowym z dnia 22.09.2023 r. na podstawie czynności z dn...",
+   "cena_za_m2": 4524
+  },
+  {
+   "id": "fc499e5b6b96395b",
+   "zrodlo": "przetargi.adradar.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Centrum/licytacje_komornicze/18156476",
+   "pierwsze_wykrycie": "2026-12-05",
+   "adres": "SZCZECIŃSKA",
+   "miasto": "Chorzów",
+   "dzielnica": "Centrum",
+   "cena_wywolawcza": 148500,
+   "metraz": 32.0,
+   "pokoje": 1,
+   "pietro": null,
+   "data_licytacji": "2026-12-10",
+   "wadium": null,
+   "typ_postepowania": "licytacja komornicza",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
+   },
+   "perelka": false,
+   "notatka": "4641 zł/m²",
+   "niekompletna": false,
+   "opis": "pierwsza licytacja nieruchomości: ***LOKAL MIESZKALNY STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ*** Prawo odrębnej własności lokalu, położonej w: CHORZÓW, ul. SZCZECIŃSKA ***/***, dla której Sąd Rejonowy w Chorzowie Wydział Ksiąg Wieczystych prowadzi księgę wieczystą nr ***. Lokal mieszkalny posiada powierzchnię użytkową 31,90 m2 i składa się z 1 pokoju, 1 kuchni bez okna zewnętrznego, 1 łazienki z WC i 1 przedpokoju. Brak pomieszczeń przynależnych do lokalu. Z prawem własności lokalu związany jest udz...",
+   "cena_za_m2": 4641
+  },
+  {
    "id": "e334af291fba6e7e",
    "zrodlo": "przetargi.adradar.pl",
    "zrodla_dodatkowe": [],
@@ -1061,80 +1102,6 @@
    "niekompletna": false,
    "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ## LOKAL STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Lokal mieszkalny położony w Gliwicach przy ulicy Ludwika Rydygiera ***/***, stanowiący odrębną nieruchomość wraz z udziałem 44/1000 w nieruchomości wspólnej, którą stanowi grunt oraz części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali. Powierzchnia użytkowa lokalu ujawniona w księdze wieczystej wynosi 35,89 m2. Do mieszkania nie przynależy piwnica. Lokal położony...",
    "cena_za_m2": 4733
-  },
-  {
-   "id": "2038744856aacc5d",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/550484-przetarg-mieszkanie-zabrze-slaskie",
-   "pierwsze_wykrycie": "2026-12-03",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 152000,
-   "metraz": 29.66,
-   "pokoje": 1,
-   "pietro": "1",
-   "data_licytacji": "2026-12-09",
-   "wadium": 15000,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "5125 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 5125
-  },
-  {
-   "id": "aaee8062b37e003d",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Ligota-Panewniki/licytacje_komornicze/18077875",
-   "pierwsze_wykrycie": "2026-11-27",
-   "adres": "LIGOCKA",
-   "miasto": "Katowice",
-   "dzielnica": "Ligota-Panewniki",
-   "cena_wywolawcza": 139637,
-   "metraz": 26.0,
-   "pokoje": 1,
-   "pietro": null,
-   "data_licytacji": "2026-12-04",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "5371 zł/m²",
-   "niekompletna": false,
-   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ***SPÓŁDZIELCZE WŁASNOŚCIOWE PRAWO DO LOKALU MIESZKALNEGO*** Przedmiotem licytacji jest zamieszkały przez dłużnika lokal mieszkalny nr ***, położony w województwie śląskim, powiecie m. Katowice, gminie m. Katowice, miejscowości Katowice, obrębie 0003, Dz. Ligota, przy ul. Ligockiej ***, na IX kondygnacji nadziemnej (8 piętrze) budynku mieszkalnego, wielorodzinnego, objęty ograniczonym prawem rzeczowym, tj. spółdzielczym prawem własnoś...",
-   "cena_za_m2": 5371
   }
  ]
 }
