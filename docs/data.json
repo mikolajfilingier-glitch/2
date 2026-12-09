@@ -1,13 +1,13 @@
 {
- "wygenerowano": "2026-12-08T17:04:37+00:00",
+ "wygenerowano": "2026-12-09T19:21:36+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
- "odrzucone_filtrem": 3,
+ "odrzucone_filtrem": 2,
  "zrodla": [
   {
    "nazwa": "przetargi.adradar.pl",
    "ok": true,
-   "liczba": 10,
+   "liczba": 7,
    "uwaga": "Lista niefiltrowana (filtr 'mieszkania' przekierowuje na archiwum) — typ nieruchomości odsiewany po stronie skryptu. Bez płatnego dostępu portal pokazuje tylko część aktualnych ogłoszeń."
   },
   {
@@ -171,80 +171,6 @@
    "niekompletna": false,
    "opis": "druga licytacja w trybie elektronicznym nieruchomości: LOKAL STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Lokal mieszkalny nr ***, położony w budynku nr ***, przy ul. Baczyńskiego w Zabrzu, składający się z 2 pokoi, kuchni, łazienki z wc oraz przedpokoju. Powierzchnia lokalu mieszkalnego wynosi 38,30 m2. Wykaz pomieszczeń lokalu: Pokój 16,40 m2, Pokój 9,60 m2, Kuchnia 4,50 m2, Łazienka z wc 3,60 m2, Przedpokój 4,20 m2, Razem pow. użytkowa 38,30 m2. Lokal położony jest na parterze budynku, posiada balkon....",
    "cena_za_m2": 3889
-  },
-  {
-   "id": "eedba517d306e0a2",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Klimont%C3%B3w/licytacje_komornicze/18153940",
-   "pierwsze_wykrycie": "2026-12-05",
-   "adres": "Kraszewskiego",
-   "miasto": "Sosnowiec",
-   "dzielnica": "Klimontów",
-   "cena_wywolawcza": 140250,
-   "metraz": 31.0,
-   "pokoje": 2,
-   "pietro": null,
-   "data_licytacji": "2026-12-10",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "4524 zł/m²",
-   "niekompletna": false,
-   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ## LOKAL MIESZKALNY Oszacowany lokal położony jest na I piętrze budynku. Powierzchnia użytkowa wynosi 31,11 m2. Lokal posiada pomieszczenie przynależne, piwnica o powierzchni 12,76 m2. Lokal sklada się z: 2 pokoi, kuchni (obecnie użytkowana jako sypialnia), łazienki, wc, przedpokoju (obecnie zaadaptowana częściowo na aneks kuchenny), balkonu. Poniższe dane zawarto w operacie szacunkowym z dnia 22.09.2023 r. na podstawie czynności z dn...",
-   "cena_za_m2": 4524
-  },
-  {
-   "id": "fc499e5b6b96395b",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Centrum/licytacje_komornicze/18156476",
-   "pierwsze_wykrycie": "2026-12-05",
-   "adres": "SZCZECIŃSKA",
-   "miasto": "Chorzów",
-   "dzielnica": "Centrum",
-   "cena_wywolawcza": 148500,
-   "metraz": 32.0,
-   "pokoje": 1,
-   "pietro": null,
-   "data_licytacji": "2026-12-10",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "4641 zł/m²",
-   "niekompletna": false,
-   "opis": "pierwsza licytacja nieruchomości: ***LOKAL MIESZKALNY STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ*** Prawo odrębnej własności lokalu, położonej w: CHORZÓW, ul. SZCZECIŃSKA ***/***, dla której Sąd Rejonowy w Chorzowie Wydział Ksiąg Wieczystych prowadzi księgę wieczystą nr ***. Lokal mieszkalny posiada powierzchnię użytkową 31,90 m2 i składa się z 1 pokoju, 1 kuchni bez okna zewnętrznego, 1 łazienki z WC i 1 przedpokoju. Brak pomieszczeń przynależnych do lokalu. Z prawem własności lokalu związany jest udz...",
-   "cena_za_m2": 4641
   },
   {
    "id": "e334af291fba6e7e",
