@@ -1,20 +1,20 @@
 {
- "wygenerowano": "2026-12-09T19:21:36+00:00",
+ "wygenerowano": "2026-12-10T20:47:44+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
- "odrzucone_filtrem": 2,
+ "odrzucone_filtrem": 1,
  "zrodla": [
   {
    "nazwa": "przetargi.adradar.pl",
    "ok": true,
-   "liczba": 7,
+   "liczba": 4,
    "uwaga": "Lista niefiltrowana (filtr 'mieszkania' przekierowuje na archiwum) — typ nieruchomości odsiewany po stronie skryptu. Bez płatnego dostępu portal pokazuje tylko część aktualnych ogłoszeń."
   },
   {
    "nazwa": "listaprzetargow.pl",
-   "ok": false,
-   "liczba": 0,
-   "uwaga": "Nie udało się pobrać żadnej oferty (45 błędów)."
+   "ok": true,
+   "liczba": 25,
+   "uwaga": "Dokładna ulica i kontakt są ukryte za płatnym dostępem portalu — widoczne jest tylko miasto, czasem dzielnica."
   },
   {
    "nazwa": "licytacje.komornik.pl",
@@ -99,6 +99,789 @@
    "cena_za_m2": 1255
   },
   {
+   "id": "d677e53ccbf649ec",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552414-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 60000,
+   "metraz": 35.56,
+   "pokoje": 1,
+   "pietro": "parter",
+   "data_licytacji": "2027-01-12",
+   "wadium": 6000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1687 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1687
+  },
+  {
+   "id": "1888dd821374897d",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552419-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 80000,
+   "metraz": 45.63,
+   "pokoje": 1,
+   "pietro": "1",
+   "data_licytacji": "2027-01-12",
+   "wadium": 8500,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1753 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1753
+  },
+  {
+   "id": "5169c4bb85ba5990",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558266-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 80000,
+   "metraz": 44.4,
+   "pokoje": 2,
+   "pietro": "3",
+   "data_licytacji": "2027-02-03",
+   "wadium": 8000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1802 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1802
+  },
+  {
+   "id": "b22e8963d3c8e539",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558259-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 50000,
+   "metraz": 27.41,
+   "pokoje": 1,
+   "pietro": "parter",
+   "data_licytacji": "2027-02-03",
+   "wadium": 5000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1824 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1824
+  },
+  {
+   "id": "304481640e9e52fc",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552416-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 90000,
+   "metraz": 48.1,
+   "pokoje": 2,
+   "pietro": "3",
+   "data_licytacji": "2027-01-12",
+   "wadium": 9500,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1871 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1871
+  },
+  {
+   "id": "e49b92f4452135b5",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552413-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 93000,
+   "metraz": 48.2,
+   "pokoje": 2,
+   "pietro": "2",
+   "data_licytacji": "2027-01-12",
+   "wadium": 9300,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1929 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1929
+  },
+  {
+   "id": "4a023190ae11ac75",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552415-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 70000,
+   "metraz": 35.4,
+   "pokoje": 1,
+   "pietro": "1",
+   "data_licytacji": "2027-01-12",
+   "wadium": 7000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1977 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1977
+  },
+  {
+   "id": "bb5f647d238a96d0",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558261-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 60000,
+   "metraz": 29.88,
+   "pokoje": 1,
+   "pietro": "2",
+   "data_licytacji": "2027-02-03",
+   "wadium": 6000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2008 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2008
+  },
+  {
+   "id": "5e097f1300e10212",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [
+    "listaprzetargow.pl"
+   ],
+   "link": "https://listaprzetargow.pl/oferty/558264-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 70000,
+   "metraz": 34.5,
+   "pokoje": 2,
+   "pietro": "3",
+   "data_licytacji": "2027-02-03",
+   "wadium": 7000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2029 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2029
+  },
+  {
+   "id": "14fe263f4e343c83",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558262-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 90000,
+   "metraz": 43.7,
+   "pokoje": 2,
+   "pietro": "1",
+   "data_licytacji": "2027-02-03",
+   "wadium": 9000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2059 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2059
+  },
+  {
+   "id": "869d971b437f0f8a",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552417-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 80000,
+   "metraz": 38.6,
+   "pokoje": 2,
+   "pietro": "1",
+   "data_licytacji": "2027-01-12",
+   "wadium": 8100,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2073 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2073
+  },
+  {
+   "id": "63e6649406a085b3",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [
+    "listaprzetargow.pl"
+   ],
+   "link": "https://listaprzetargow.pl/oferty/558265-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 70000,
+   "metraz": 33.58,
+   "pokoje": 1,
+   "pietro": "1",
+   "data_licytacji": "2027-02-03",
+   "wadium": 7000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2085 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2085
+  },
+  {
+   "id": "c5d32b86f4e72d98",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552418-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 70000,
+   "metraz": 32.8,
+   "pokoje": 1,
+   "pietro": "1",
+   "data_licytacji": "2027-01-12",
+   "wadium": 7500,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2134 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2134
+  },
+  {
+   "id": "0489a9745d116744",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552412-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 100000,
+   "metraz": 46.21,
+   "pokoje": 2,
+   "pietro": "parter",
+   "data_licytacji": "2027-01-12",
+   "wadium": 10000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2164 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2164
+  },
+  {
+   "id": "414ba2c83958e391",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552405-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 70000,
+   "metraz": 31.77,
+   "pokoje": 1,
+   "pietro": null,
+   "data_licytacji": "2027-01-04",
+   "wadium": 7000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2203 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2203
+  },
+  {
+   "id": "0e42c079117676cb",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552404-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 80000,
+   "metraz": 34.55,
+   "pokoje": 1,
+   "pietro": "parter",
+   "data_licytacji": "2027-01-04",
+   "wadium": 8000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2315 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2315
+  },
+  {
+   "id": "a4f5f829f365d746",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552408-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 120000,
+   "metraz": 49.9,
+   "pokoje": 2,
+   "pietro": "1",
+   "data_licytacji": "2027-01-12",
+   "wadium": 12000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2405 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2405
+  },
+  {
+   "id": "afcf76df51914710",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [
+    "listaprzetargow.pl"
+   ],
+   "link": "https://listaprzetargow.pl/oferty/552407-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 90000,
+   "metraz": 36.67,
+   "pokoje": 2,
+   "pietro": "2",
+   "data_licytacji": "2027-01-04",
+   "wadium": 9500,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2454 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2454
+  },
+  {
+   "id": "8169d135b4abebdf",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552409-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 110000,
+   "metraz": 43.93,
+   "pokoje": 3,
+   "pietro": "parter",
+   "data_licytacji": "2027-01-12",
+   "wadium": 11000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2504 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2504
+  },
+  {
+   "id": "59da89ab4089e734",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552411-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 90000,
+   "metraz": 35.71,
+   "pokoje": 1,
+   "pietro": "1",
+   "data_licytacji": "2027-01-12",
+   "wadium": 9000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2520 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2520
+  },
+  {
+   "id": "f62e94d6cbae9d0e",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/552403-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 100000,
+   "metraz": 36.8,
+   "pokoje": 1,
+   "pietro": "1",
+   "data_licytacji": "2027-01-04",
+   "wadium": 10500,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2717 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2717
+  },
+  {
    "id": "f5bb35e662228462",
    "zrodlo": "przetargi.adradar.pl",
    "zrodla_dodatkowe": [],
@@ -136,21 +919,21 @@
    "cena_za_m2": 2842
   },
   {
-   "id": "99370eddaaac0a0f",
-   "zrodlo": "przetargi.adradar.pl",
+   "id": "b745a17efe0c3fc5",
+   "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Helenka/licytacje_komornicze/17998193",
-   "pierwsze_wykrycie": "2026-11-28",
-   "adres": "Baczyńskiego",
+   "link": "https://listaprzetargow.pl/oferty/552410-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-10",
+   "adres": null,
    "miasto": "Zabrze",
-   "dzielnica": "Helenka",
-   "cena_wywolawcza": 147800,
-   "metraz": 38.0,
-   "pokoje": 2,
-   "pietro": null,
-   "data_licytacji": "2026-12-09",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
+   "dzielnica": null,
+   "cena_wywolawcza": 90000,
+   "metraz": 30.1,
+   "pokoje": 1,
+   "pietro": "3",
+   "data_licytacji": "2027-01-12",
+   "wadium": 8000,
+   "typ_postepowania": "przetarg",
    "stan_prawny_uwagi": null,
    "ogrzewanie": null,
    "media": {
@@ -164,50 +947,13 @@
    },
    "flaga_okolica": {
     "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
    },
    "perelka": false,
-   "notatka": "3889 zł/m²",
-   "niekompletna": false,
-   "opis": "druga licytacja w trybie elektronicznym nieruchomości: LOKAL STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Lokal mieszkalny nr ***, położony w budynku nr ***, przy ul. Baczyńskiego w Zabrzu, składający się z 2 pokoi, kuchni, łazienki z wc oraz przedpokoju. Powierzchnia lokalu mieszkalnego wynosi 38,30 m2. Wykaz pomieszczeń lokalu: Pokój 16,40 m2, Pokój 9,60 m2, Kuchnia 4,50 m2, Łazienka z wc 3,60 m2, Przedpokój 4,20 m2, Razem pow. użytkowa 38,30 m2. Lokal położony jest na parterze budynku, posiada balkon....",
-   "cena_za_m2": 3889
-  },
-  {
-   "id": "e334af291fba6e7e",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Trynek/licytacje_komornicze/18062510",
-   "pierwsze_wykrycie": "2026-12-01",
-   "adres": "Rydygiera",
-   "miasto": "Gliwice",
-   "dzielnica": "Trynek",
-   "cena_wywolawcza": 170400,
-   "metraz": 36.0,
-   "pokoje": 2,
-   "pietro": null,
-   "data_licytacji": "2026-12-09",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "4733 zł/m²",
-   "niekompletna": false,
-   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ## LOKAL STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Lokal mieszkalny położony w Gliwicach przy ulicy Ludwika Rydygiera ***/***, stanowiący odrębną nieruchomość wraz z udziałem 44/1000 w nieruchomości wspólnej, którą stanowi grunt oraz części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali. Powierzchnia użytkowa lokalu ujawniona w księdze wieczystej wynosi 35,89 m2. Do mieszkania nie przynależy piwnica. Lokal położony...",
-   "cena_za_m2": 4733
+   "notatka": "2990 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2990
   }
  ]
 }
