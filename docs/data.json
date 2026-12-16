@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-16T01:05:17+00:00",
+ "wygenerowano": "2026-12-16T15:57:35+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
  "odrzucone_filtrem": 10,
@@ -473,11 +473,46 @@
    "cena_za_m2": 2239
   },
   {
+   "id": "c56f2633ea78d6e3",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560058-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-16",
+   "adres": null,
+   "miasto": "Katowice",
+   "dzielnica": null,
+   "cena_wywolawcza": 180000,
+   "metraz": 45.2,
+   "pokoje": 1,
+   "pietro": "2",
+   "data_licytacji": "2027-02-09",
+   "wadium": 18000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "3982 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 3982
+  },
+  {
    "id": "a91099ef1b0d8d05",
    "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [
-    "listaprzetargow.pl"
-   ],
+   "zrodla_dodatkowe": [],
    "link": "https://listaprzetargow.pl/oferty/560060-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
