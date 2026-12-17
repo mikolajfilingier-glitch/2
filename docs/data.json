@@ -1,13 +1,13 @@
 {
- "wygenerowano": "2026-12-16T15:57:35+00:00",
+ "wygenerowano": "2026-12-17T11:38:45+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
- "odrzucone_filtrem": 10,
+ "odrzucone_filtrem": 12,
  "zrodla": [
   {
    "nazwa": "przetargi.adradar.pl",
    "ok": true,
-   "liczba": 7,
+   "liczba": 11,
    "uwaga": "Lista niefiltrowana (filtr 'mieszkania' przekierowuje na archiwum) — typ nieruchomości odsiewany po stronie skryptu. Bez płatnego dostępu portal pokazuje tylko część aktualnych ogłoszeń."
   },
   {
@@ -60,6 +60,43 @@
    "niekompletna": false,
    "opis": "druga licytacja nieruchomości: LOKAL MIESZKALNY STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Licytacji podlega lokal mieszkalny nr *** położony w Bytomiu przy ul. Siemianowickiej ***, dla którego prowadzona jest księga wieczysta *** przez IV Wydział Sądu Rejonowego w Bytomiu. Lokal mieszkalny o powierzchni użytkowej 86,34 m2 składa się z dwóch pokoi, kuchni, łazienki, ubikacji i przedpokoju. Do lokalu przynależą komórka i piwnica o łącznej powierzchni użytkowej 32,43 m2. Łączna powierzchnia lokalu wraz z...",
    "cena_za_m2": 672
+  },
+  {
+   "id": "5a4439967c3c7df2",
+   "zrodlo": "przetargi.adradar.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Sosnowiec/licytacje_komornicze/18153987",
+   "pierwsze_wykrycie": "2026-12-17",
+   "adres": "Żeromskiego",
+   "miasto": "Sosnowiec",
+   "dzielnica": null,
+   "cena_wywolawcza": 70500,
+   "metraz": 67.0,
+   "pokoje": 2,
+   "pietro": null,
+   "data_licytacji": "2027-01-13",
+   "wadium": null,
+   "typ_postepowania": "licytacja komornicza",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
+   },
+   "perelka": false,
+   "notatka": "1052 zł/m²; duży metraż",
+   "niekompletna": false,
+   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ***/***/*** ***/***/*** Adres nieruchomości Żeromskiego ***/***, 41-205 Sosnowiec, poczta Sosnowiec Przeznaczenie gospodarcze nieruchomości Teren zabudowy mieszkaniowej Dla nieruchomości prowadzona jest dokumentacja księga wieczysta (NKW) o numerze ***/***/***, Sąd Rejonowy w Sosnowcu VI Wydział Ksiąg Wieczystych",
+   "cena_za_m2": 1052
   },
   {
    "id": "c24f779a51b27f92",
@@ -473,43 +510,6 @@
    "cena_za_m2": 2239
   },
   {
-   "id": "c56f2633ea78d6e3",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/560058-przetarg-mieszkanie-zabrze-slaskie",
-   "pierwsze_wykrycie": "2026-12-16",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 180000,
-   "metraz": 45.2,
-   "pokoje": 1,
-   "pietro": "2",
-   "data_licytacji": "2027-02-09",
-   "wadium": 18000,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "3982 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 3982
-  },
-  {
    "id": "a91099ef1b0d8d05",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
@@ -658,6 +658,43 @@
    "cena_za_m2": 4827
   },
   {
+   "id": "c56f2633ea78d6e3",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560058-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-16",
+   "adres": null,
+   "miasto": "Katowice",
+   "dzielnica": null,
+   "cena_wywolawcza": 180000,
+   "metraz": 35.4,
+   "pokoje": 1,
+   "pietro": "2",
+   "data_licytacji": "2027-02-09",
+   "wadium": 18000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "5085 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 5085
+  },
+  {
    "id": "a9244065fbcf0019",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
@@ -730,6 +767,43 @@
    "niekompletna": true,
    "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
    "cena_za_m2": 5691
+  },
+  {
+   "id": "3bcecd0346bfe2d8",
+   "zrodlo": "przetargi.adradar.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Gliwice/licytacje_komornicze/18155216",
+   "pierwsze_wykrycie": "2026-12-17",
+   "adres": "Dunikowskiego",
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 168750,
+   "metraz": 26.0,
+   "pokoje": 1,
+   "pietro": null,
+   "data_licytacji": "2027-01-13",
+   "wadium": null,
+   "typ_postepowania": "licytacja komornicza",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
+   },
+   "perelka": false,
+   "notatka": "6490 zł/m²",
+   "niekompletna": false,
+   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ***LOKAL MIESZKALNY W GLIWICACH, UL. DUNIKOWSKIEGO ***/*** lokal mieszkalny w Gliwicach, Ul. Dunikowskiego ***/*** Adres nieruchomości Dunikowskiego ***/***, 44-100 Gliwice, poczta Gliwice Przeznaczenie gospodarcze nieruchomości Teren zabudowy mieszkaniowej wielorodzinnej Dla nieruchomości prowadzona jest dokumentacja księga wieczysta (NKW) o numerze ***, Sąd Rejonowy w Gliwicach VIII Wydział Ksiąg Wieczystych",
+   "cena_za_m2": 6490
   }
  ]
 }
