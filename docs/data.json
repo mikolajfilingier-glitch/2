@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-17T11:38:45+00:00",
+ "wygenerowano": "2026-12-18T11:13:32+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
  "odrzucone_filtrem": 12,
@@ -658,43 +658,6 @@
    "cena_za_m2": 4827
   },
   {
-   "id": "c56f2633ea78d6e3",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/560058-przetarg-mieszkanie-zabrze-slaskie",
-   "pierwsze_wykrycie": "2026-12-16",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 180000,
-   "metraz": 35.4,
-   "pokoje": 1,
-   "pietro": "2",
-   "data_licytacji": "2027-02-09",
-   "wadium": 18000,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "5085 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 5085
-  },
-  {
    "id": "a9244065fbcf0019",
    "zrodlo": "listaprzetargow.pl",
    "zrodla_dodatkowe": [],
@@ -804,6 +767,43 @@
    "niekompletna": false,
    "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ***LOKAL MIESZKALNY W GLIWICACH, UL. DUNIKOWSKIEGO ***/*** lokal mieszkalny w Gliwicach, Ul. Dunikowskiego ***/*** Adres nieruchomości Dunikowskiego ***/***, 44-100 Gliwice, poczta Gliwice Przeznaczenie gospodarcze nieruchomości Teren zabudowy mieszkaniowej wielorodzinnej Dla nieruchomości prowadzona jest dokumentacja księga wieczysta (NKW) o numerze ***, Sąd Rejonowy w Gliwicach VIII Wydział Ksiąg Wieczystych",
    "cena_za_m2": 6490
+  },
+  {
+   "id": "c56f2633ea78d6e3",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560058-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-16",
+   "adres": null,
+   "miasto": "Katowice",
+   "dzielnica": null,
+   "cena_wywolawcza": 180000,
+   "metraz": 27.41,
+   "pokoje": 1,
+   "pietro": "2",
+   "data_licytacji": "2027-02-09",
+   "wadium": 18000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "6567 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 6567
   }
  ]
 }
