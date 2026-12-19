@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-18T11:13:32+00:00",
+ "wygenerowano": "2026-12-19T10:42:24+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
  "odrzucone_filtrem": 12,
@@ -7,7 +7,7 @@
   {
    "nazwa": "przetargi.adradar.pl",
    "ok": true,
-   "liczba": 11,
+   "liczba": 10,
    "uwaga": "Lista niefiltrowana (filtr 'mieszkania' przekierowuje na archiwum) — typ nieruchomości odsiewany po stronie skryptu. Bez płatnego dostępu portal pokazuje tylko część aktualnych ogłoszeń."
   },
   {
@@ -24,43 +24,6 @@
   }
  ],
  "oferty": [
-  {
-   "id": "a7144130cd593d4c",
-   "zrodlo": "przetargi.adradar.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Bytom/licytacje_komornicze/18135423",
-   "pierwsze_wykrycie": "2026-12-12",
-   "adres": "Siemianowicka",
-   "miasto": "Bytom",
-   "dzielnica": null,
-   "cena_wywolawcza": 80000,
-   "metraz": 119.0,
-   "pokoje": 2,
-   "pietro": null,
-   "data_licytacji": "2026-12-18",
-   "wadium": null,
-   "typ_postepowania": "licytacja komornicza",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
-   },
-   "perelka": false,
-   "notatka": "672 zł/m²; duży metraż",
-   "niekompletna": false,
-   "opis": "druga licytacja nieruchomości: LOKAL MIESZKALNY STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Licytacji podlega lokal mieszkalny nr *** położony w Bytomiu przy ul. Siemianowickiej ***, dla którego prowadzona jest księga wieczysta *** przez IV Wydział Sądu Rejonowego w Bytomiu. Lokal mieszkalny o powierzchni użytkowej 86,34 m2 składa się z dwóch pokoi, kuchni, łazienki, ubikacji i przedpokoju. Do lokalu przynależą komórka i piwnica o łącznej powierzchni użytkowej 32,43 m2. Łączna powierzchnia lokalu wraz z...",
-   "cena_za_m2": 672
-  },
   {
    "id": "5a4439967c3c7df2",
    "zrodlo": "przetargi.adradar.pl",
@@ -142,7 +105,7 @@
    "link": "https://listaprzetargow.pl/oferty/552419-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 80000,
    "metraz": 45.63,
@@ -179,7 +142,7 @@
    "link": "https://listaprzetargow.pl/oferty/558266-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 80000,
    "metraz": 44.4,
@@ -216,7 +179,7 @@
    "link": "https://listaprzetargow.pl/oferty/558259-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 50000,
    "metraz": 27.41,
@@ -253,7 +216,7 @@
    "link": "https://listaprzetargow.pl/oferty/558261-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 60000,
    "metraz": 29.88,
@@ -292,7 +255,7 @@
    "link": "https://listaprzetargow.pl/oferty/558264-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 70000,
    "metraz": 34.5,
@@ -329,7 +292,7 @@
    "link": "https://listaprzetargow.pl/oferty/558262-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 90000,
    "metraz": 43.7,
@@ -366,7 +329,7 @@
    "link": "https://listaprzetargow.pl/oferty/552417-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 80000,
    "metraz": 38.6,
@@ -405,7 +368,7 @@
    "link": "https://listaprzetargow.pl/oferty/558265-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 70000,
    "metraz": 33.58,
@@ -442,7 +405,7 @@
    "link": "https://listaprzetargow.pl/oferty/552418-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 70000,
    "metraz": 32.8,
@@ -471,6 +434,43 @@
    "niekompletna": true,
    "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
    "cena_za_m2": 2134
+  },
+  {
+   "id": "c56f2633ea78d6e3",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560058-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-16",
+   "adres": null,
+   "miasto": "Zabrze",
+   "dzielnica": null,
+   "cena_wywolawcza": 180000,
+   "metraz": 83.8,
+   "pokoje": 1,
+   "pietro": "2",
+   "data_licytacji": "2027-02-09",
+   "wadium": 18000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2148 zł/m²; duży metraż; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2148
   },
   {
    "id": "cf844e779f24988f",
@@ -516,7 +516,7 @@
    "link": "https://listaprzetargow.pl/oferty/560060-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 180000,
    "metraz": 42.65,
@@ -553,7 +553,7 @@
    "link": "https://listaprzetargow.pl/oferty/560061-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 110000,
    "metraz": 25.03,
@@ -590,7 +590,7 @@
    "link": "https://listaprzetargow.pl/oferty/560059-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 130000,
    "metraz": 28.97,
@@ -627,7 +627,7 @@
    "link": "https://listaprzetargow.pl/oferty/560065-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 160000,
    "metraz": 33.15,
@@ -664,7 +664,7 @@
    "link": "https://listaprzetargow.pl/oferty/560064-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 160000,
    "metraz": 30.64,
@@ -701,7 +701,7 @@
    "link": "https://listaprzetargow.pl/oferty/560066-przetarg-mieszkanie-zabrze-slaskie",
    "pierwsze_wykrycie": "2026-12-16",
    "adres": null,
-   "miasto": "Katowice",
+   "miasto": "Zabrze",
    "dzielnica": null,
    "cena_wywolawcza": 140000,
    "metraz": 24.6,
@@ -767,43 +767,6 @@
    "niekompletna": false,
    "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ***LOKAL MIESZKALNY W GLIWICACH, UL. DUNIKOWSKIEGO ***/*** lokal mieszkalny w Gliwicach, Ul. Dunikowskiego ***/*** Adres nieruchomości Dunikowskiego ***/***, 44-100 Gliwice, poczta Gliwice Przeznaczenie gospodarcze nieruchomości Teren zabudowy mieszkaniowej wielorodzinnej Dla nieruchomości prowadzona jest dokumentacja księga wieczysta (NKW) o numerze ***, Sąd Rejonowy w Gliwicach VIII Wydział Ksiąg Wieczystych",
    "cena_za_m2": 6490
-  },
-  {
-   "id": "c56f2633ea78d6e3",
-   "zrodlo": "listaprzetargow.pl",
-   "zrodla_dodatkowe": [],
-   "link": "https://listaprzetargow.pl/oferty/560058-przetarg-mieszkanie-zabrze-slaskie",
-   "pierwsze_wykrycie": "2026-12-16",
-   "adres": null,
-   "miasto": "Katowice",
-   "dzielnica": null,
-   "cena_wywolawcza": 180000,
-   "metraz": 27.41,
-   "pokoje": 1,
-   "pietro": "2",
-   "data_licytacji": "2027-02-09",
-   "wadium": 18000,
-   "typ_postepowania": "przetarg",
-   "stan_prawny_uwagi": null,
-   "ogrzewanie": null,
-   "media": {
-    "woda": null,
-    "prad": null,
-    "gaz": null
-   },
-   "flaga_budynek": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
-   },
-   "flaga_okolica": {
-    "poziom": "brak",
-    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
-   },
-   "perelka": false,
-   "notatka": "6567 zł/m²; brak ulicy w ogłoszeniu",
-   "niekompletna": true,
-   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 6567
   }
  ]
 }
