@@ -1,8 +1,8 @@
 {
- "wygenerowano": "2026-12-25T12:35:54+00:00",
+ "wygenerowano": "2026-12-26T11:39:09+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
- "odrzucone_filtrem": 6,
+ "odrzucone_filtrem": 13,
  "zrodla": [
   {
    "nazwa": "przetargi.adradar.pl",
@@ -12,9 +12,9 @@
   },
   {
    "nazwa": "listaprzetargow.pl",
-   "ok": false,
-   "liczba": 0,
-   "uwaga": "Nie udało się pobrać żadnej oferty (45 błędów)."
+   "ok": true,
+   "liczba": 25,
+   "uwaga": "Dokładna ulica i kontakt są ukryte za płatnym dostępem portalu — widoczne jest tylko miasto, czasem dzielnica."
   },
   {
    "nazwa": "licytacje.komornik.pl",
@@ -99,6 +99,193 @@
    "cena_za_m2": 1502
   },
   {
+   "id": "5169c4bb85ba5990",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558266-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 80000,
+   "metraz": 44.4,
+   "pokoje": 2,
+   "pietro": "3",
+   "data_licytacji": "2027-02-03",
+   "wadium": 8000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "1802 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 1802
+  },
+  {
+   "id": "bb5f647d238a96d0",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558261-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 60000,
+   "metraz": 29.88,
+   "pokoje": 1,
+   "pietro": "2",
+   "data_licytacji": "2027-02-03",
+   "wadium": 6000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2008 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2008
+  },
+  {
+   "id": "5e097f1300e10212",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [
+    "listaprzetargow.pl"
+   ],
+   "link": "https://listaprzetargow.pl/oferty/558264-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 70000,
+   "metraz": 34.5,
+   "pokoje": 2,
+   "pietro": "3",
+   "data_licytacji": "2027-02-03",
+   "wadium": 7000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2029 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2029
+  },
+  {
+   "id": "14fe263f4e343c83",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558262-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 90000,
+   "metraz": 43.7,
+   "pokoje": 2,
+   "pietro": "1",
+   "data_licytacji": "2027-02-03",
+   "wadium": 9000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2059 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2059
+  },
+  {
+   "id": "63e6649406a085b3",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/558265-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 70000,
+   "metraz": 33.58,
+   "pokoje": 1,
+   "pietro": "1",
+   "data_licytacji": "2027-02-03",
+   "wadium": 7000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "2085 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2085
+  },
+  {
    "id": "cf844e779f24988f",
    "zrodlo": "przetargi.adradar.pl",
    "zrodla_dodatkowe": [],
@@ -134,6 +321,413 @@
    "niekompletna": false,
    "opis": "druga licytacja w trybie elektronicznym nieruchomości: ## LOKAL MIESZKALNY STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Przedmiotem licytacji jest prawo własności nieruchomości lokalowej – lokalu mieszkalnego nr ***, znajdującego się w budynku wielorodzinnym przy ul. Orzegowskiej *** w Rudzie Śląskiej (dzielnica Ruda). Dla nieruchomości prowadzona jest księga wieczysta nr ***. Charakterystyka lokalu: Powierzchnia użytkowa: 49,88 m2. Kondygnacja: II kondygnacja (I piętro). Układ funkcjonalny: 2 pokoje, ku...",
    "cena_za_m2": 2239
+  },
+  {
+   "id": "5d340c117434e4cb",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560056-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 210000,
+   "metraz": 73.98,
+   "pokoje": 2,
+   "pietro": "parter",
+   "data_licytacji": "2027-02-09",
+   "wadium": 21500,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": true,
+   "notatka": "2839 zł/m²; powyżej progu o 30 000 zł; duży metraż; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 2839
+  },
+  {
+   "id": "52ad704938a9b786",
+   "zrodlo": "przetargi.adradar.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://przetargi.adradar.pl/przetarg/mieszkania/Szombierki/licytacje_komornicze/18153952",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": "Mochnackiego",
+   "miasto": "Bytom",
+   "dzielnica": "Szombierki",
+   "cena_wywolawcza": 180750,
+   "metraz": 63.0,
+   "pokoje": 3,
+   "pietro": null,
+   "data_licytacji": "2027-01-08",
+   "wadium": null,
+   "typ_postepowania": "licytacja komornicza",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Adres znany — sprawdź okolicę na mapie (przycisk na karcie)."
+   },
+   "perelka": true,
+   "notatka": "2869 zł/m²; powyżej progu o 750 zł; duży metraż",
+   "niekompletna": false,
+   "opis": "pierwsza licytacja w trybie elektronicznym nieruchomości: ## LOKAL MIESZKALNY STANOWIĄCY ODRĘBNĄ NIERUCHOMOŚĆ Licytacji podlega lokal mieszkalny stanowiący odrębną nieruchomość o powierzchni użytkowej 53,29 m2. Do lokalu mieszkalnego przynależy piwnica o pow. uż. 9,38 m2. Łączna powierzchnia lokalu mieszkalnego wraz z przynależną piwnicą wynosi 62,67 m2. Dla przedmiotowej nieruchomości prowadzona jest księga wieczysta nr *** przez IV Wydział Ksiąg Wieczystych Sądu Rejonowego w Bytomiu. Z wła...",
+   "cena_za_m2": 2869
+  },
+  {
+   "id": "2fdcd8e811466dad",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/562434-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 159000,
+   "metraz": 39.2,
+   "pokoje": 2,
+   "pietro": "2",
+   "data_licytacji": "2026-12-30",
+   "wadium": null,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "4056 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 4056
+  },
+  {
+   "id": "a91099ef1b0d8d05",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560060-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 180000,
+   "metraz": 42.65,
+   "pokoje": 2,
+   "pietro": "1",
+   "data_licytacji": "2027-02-09",
+   "wadium": 17000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "4220 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 4220
+  },
+  {
+   "id": "f9cae2fa8cbb83e9",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560061-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 110000,
+   "metraz": 25.03,
+   "pokoje": 1,
+   "pietro": "1",
+   "data_licytacji": "2027-02-09",
+   "wadium": 11000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "4395 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 4395
+  },
+  {
+   "id": "42244d43b67cd0c2",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/562239-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 162000,
+   "metraz": 36.47,
+   "pokoje": 2,
+   "pietro": "7",
+   "data_licytacji": "2027-01-13",
+   "wadium": 7000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "4442 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 4442
+  },
+  {
+   "id": "c06082e45832e44e",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560059-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 130000,
+   "metraz": 28.97,
+   "pokoje": 1,
+   "pietro": "parter",
+   "data_licytacji": "2027-02-09",
+   "wadium": 13000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "4487 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 4487
+  },
+  {
+   "id": "b6b31a165567546e",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560065-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 160000,
+   "metraz": 33.15,
+   "pokoje": 2,
+   "pietro": "2",
+   "data_licytacji": "2027-02-09",
+   "wadium": 15000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "4827 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 4827
+  },
+  {
+   "id": "c56f2633ea78d6e3",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560058-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 180000,
+   "metraz": 35.4,
+   "pokoje": 1,
+   "pietro": "2",
+   "data_licytacji": "2027-02-09",
+   "wadium": 18000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "5085 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 5085
+  },
+  {
+   "id": "a9244065fbcf0019",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560064-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 160000,
+   "metraz": 30.64,
+   "pokoje": 1,
+   "pietro": "parter",
+   "data_licytacji": "2027-02-09",
+   "wadium": 16000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "5222 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 5222
+  },
+  {
+   "id": "1bb44baa1fc38987",
+   "zrodlo": "listaprzetargow.pl",
+   "zrodla_dodatkowe": [],
+   "link": "https://listaprzetargow.pl/oferty/560066-przetarg-mieszkanie-zabrze-slaskie",
+   "pierwsze_wykrycie": "2026-12-26",
+   "adres": null,
+   "miasto": "Gliwice",
+   "dzielnica": null,
+   "cena_wywolawcza": 140000,
+   "metraz": 24.6,
+   "pokoje": 1,
+   "pietro": "3",
+   "data_licytacji": "2027-02-09",
+   "wadium": 14000,
+   "typ_postepowania": "przetarg",
+   "stan_prawny_uwagi": null,
+   "ogrzewanie": null,
+   "media": {
+    "woda": null,
+    "prad": null,
+    "gaz": null
+   },
+   "flaga_budynek": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie zawiera informacji o stanie budynku."
+   },
+   "flaga_okolica": {
+    "poziom": "brak",
+    "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
+   },
+   "perelka": false,
+   "notatka": "5691 zł/m²; brak ulicy w ogłoszeniu",
+   "niekompletna": true,
+   "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
+   "cena_za_m2": 5691
   },
   {
    "id": "3bcecd0346bfe2d8",
