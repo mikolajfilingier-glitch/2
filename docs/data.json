@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2027-01-01T13:35:23+00:00",
+ "wygenerowano": "2027-01-02T12:07:45+00:00",
  "prog_podstawowy": 180000,
  "prog_perelki": 220000,
  "odrzucone_filtrem": 12,
@@ -593,7 +593,7 @@
    "miasto": "Katowice",
    "dzielnica": null,
    "cena_wywolawcza": 180000,
-   "metraz": 36.8,
+   "metraz": 36.47,
    "pokoje": 1,
    "pietro": "2",
    "data_licytacji": "2027-02-09",
@@ -615,10 +615,10 @@
     "powod": "Ogłoszenie nie podaje ulicy, więc okolicy nie da się sprawdzić."
    },
    "perelka": false,
-   "notatka": "4891 zł/m²; brak ulicy w ogłoszeniu",
+   "notatka": "4936 zł/m²; brak ulicy w ogłoszeniu",
    "niekompletna": true,
    "opis": "Pokaż ofertę Po odblokowaniu zobaczysz dokładny adres, link do strony oferenta oraz pełną treść ogłoszenia.",
-   "cena_za_m2": 4891
+   "cena_za_m2": 4936
   },
   {
    "id": "a9244065fbcf0019",
